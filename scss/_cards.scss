@@ -1,0 +1,38 @@
+@use "variables" as *;
+@use "mixins" as *;
+
+.hero {
+  min-height: 70vh;
+  padding: 3rem 0;
+  text-align: center;
+
+  @include flex-center;
+
+  .container {
+    max-width: 800px;
+  }
+
+  h1 {
+    font-size: 4rem;
+    color: $color-principal;
+    margin-bottom: 1.5rem;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto 1.5rem;
+    transition: 0.3s;
+  }
+
+  img:hover {
+    transform: scale(1.05);
+  }
+
+  p {
+    max-width: 650px;
+    margin: 0 auto 1.5rem;
+  }
+}

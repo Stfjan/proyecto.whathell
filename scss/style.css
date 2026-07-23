@@ -1,0 +1,55 @@
+body {
+  background-color: #0d0d0d;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  color: #ff6a00;
+}
+
+.navbar-wth {
+  background-color: black;
+}
+.navbar-wth .nav-link {
+  color: white;
+}
+.navbar-wth .nav-link:hover {
+  color: #ff6a00;
+}
+
+v .hero {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+v .hero h1 {
+  font-size: 4rem;
+  color: #ff6a00;
+}
+v .hero img {
+  max-width: 300px;
+  transition: 0.3s;
+}
+v .hero img:hover {
+  transform: scale(1.05);
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+  .hero img {
+    max-width: 200px;
+  }
+}/*# sourceMappingURL=style.css.map */

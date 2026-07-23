@@ -1,0 +1,17 @@
+@use "variables" as *;
+
+.navbar-wth {
+  background-color: black;
+
+  .navbar-brand {
+    color: white;
+  }
+
+  .nav-link {
+    color: white;
+
+    &:hover {
+      color: $color-principal;
+    }
+  }
+}
